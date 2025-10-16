@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1453 >>
+stream
+BT /F1 12 Tf 72 720 Td (Multi-Agent Assistant Knowledge Base) Tj T* 72 702 Td (This handbook explains how internal and external tools collaborate.) Tj T* 72 684 Td (Internal Knowledge Workflow:) Tj T* 72 666 Td (- Classify the user's goal and pick the right specialists.) Tj T* 72 648 Td (- Query the curated project documents stored in Postgres with pgvector.) Tj T* 72 630 Td (- Summarize findings with accurate citations using the chunk identifiers.) Tj T* 72 612 Td (External Research Workflow:) Tj T* 72 594 Td (- Use trustworthy web sources for fresh statistics and market data.) Tj T* 72 576 Td (- Capture the title, url, and key snippet for every result.) Tj T* 72 558 Td (- Prioritize sources published within the last twelve months when available.) Tj T* 72 540 Td (Response Quality Checklist:) Tj T* 72 522 Td (- Combine overlapping evidence into a single, concise explanation.) Tj T* 72 504 Td (- Highlight conflicting data and recommend a follow-up investigation if needed.) Tj T* 72 486 Td (- Close with two actionable next steps tailored to the user's goal.) Tj T* 72 468 Td (Example Scenarios:) Tj T* 72 450 Td (1. Research a productivity technique from the internal handbook and add one fresh web insight.) Tj T* 72 432 Td (2. Summarize onboarding policies stored in the PDF and reference the relevant chunk identifiers.) Tj T* 72 414 Td (3. Compare an internal recommendation with market benchmarks gathered from the web search.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001746 00000 n 
+trailer
+<< /Root 1 0 R /Size 6 >>
+startxref
+1816
+%%EOF
